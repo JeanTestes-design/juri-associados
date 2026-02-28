@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juri Associados — Advocacia de Alto Padrão</title>
+  <meta name="description" content="Juri Associados — escritório de advocacia premium em São Paulo. Direito Civil, Trabalhista, Imobiliário, Família, Consumidor e Empresarial. +500 casos resolvidos. Primeira consulta gratuita." />
+  <meta property="og:title" content="Juri Associados — Advocacia de Alto Padrão" />
+  <meta property="og:description" content="Somos mais que advogados: Somos seu apoio na busca por justiça e paz. Fale com nossos especialistas." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Juri Associados",
+    "description": "Escritório de advocacia premium em São Paulo",
+    "telephone": "(11) XXXX-XXXX",
+    "email": "contato@juriassociados.com.br",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="18" y="2" width="4" height="5" rx="1" fill="#B8975A"/>
+          <rect x="4" y="30" width="32" height="4" rx="2" fill="#B8975A"/>
+          <rect x="10" y="10" width="4" height="22" rx="1" fill="#B8975A"/>
+          <rect x="18" y="8" width="4" height="24" rx="1" fill="#B8975A"/>
+          <rect x="26" y="10" width="4" height="22" rx="1" fill="#B8975A"/>
+          <rect x="2" y="34" width="36" height="4" rx="2" fill="#B8975A"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-juri">JURI</span>
+          <span class="logo-assoc">Associados</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link active">Início</a></li>
+        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#sobre" class="nav-link">Quem Somos</a></li>
+        <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="#formulario" class="btn btn-nav" id="navCta">Fale com um Advogado</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="drawer" id="drawer">
+    <button class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button>
+    <div class="drawer-logo">
+      <span class="logo-juri">JURI</span>
+      <span class="logo-assoc">Associados</span>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#inicio" class="drawer-link">Início</a></li>
+      <li><a href="#servicos" class="drawer-link">Serviços</a></li>
+      <li><a href="#sobre" class="drawer-link">Quem Somos</a></li>
+      <li><a href="#depoimentos" class="drawer-link">Depoimentos</a></li>
+      <li><a href="#contato" class="drawer-link">Contato</a></li>
+    </ul>
+    <a href="#formulario" class="btn btn-primary drawer-cta">Fale com um Advogado</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="inicio">
+    <div class="hero-container">
+      <div class="hero-content reveal">
+        <span class="hero-tag">ADVOCACIA DE ALTO PADRÃO</span>
+        <h1 class="hero-title">Somos mais que advogados: Somos seu apoio na busca por <em>justiça e paz</em></h1>
+        <p class="hero-subtitle">Fale com nosso time e tenha seus direitos defendidos de forma estratégica, ágil e firme.</p>
+        <div class="hero-actions">
+          <a href="#formulario" class="btn btn-primary" id="heroCta1">Torne-se um Caso de Sucesso</a>
+          <a href="#servicos" class="btn btn-ghost" id="heroCta2">Conheça Nossos Serviços</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 4.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>+500 Casos resolvidos</span>
+          <span class="badge"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 4.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>15 anos de atuação</span>
+          <span class="badge"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 4.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Atendimento humanizado</span>
+        </div>
+      </div>
+      <div class="hero-image-wrap reveal reveal-delay">
+        <div class="hero-img-frame">
+          <img src="hero_lawyer.png" alt="Advogada profissional da Juri Associados, postura confiante e elegante" class="hero-img" loading="eager" />
+          <div class="hero-img-badge">
+            <svg viewBox="0 0 24 24" fill="none" class="badge-icon"><path d="M12 3L4 7v5c0 5.25 3.4 10.15 8 11.35C16.6 22.15 20 17.25 20 12V7l-8-4z" fill="#B8975A"/><path d="M9 12.5l2.5 2.5L15.5 10" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Confiança & Excelência</span>
+          </div>
+        </div>
+        <div class="hero-decoration"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>ESCRITÓRIO DE ADVOCACIA</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>EXCELÊNCIA JURÍDICA</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>ADVOCACIA PREMIUM</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>DIREITOS GARANTIDOS</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>ESCRITÓRIO DE ADVOCACIA</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>EXCELÊNCIA JURÍDICA</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>ADVOCACIA PREMIUM</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+        <span>DIREITOS GARANTIDOS</span>
+        <svg class="marquee-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C10.89 2 10 2.9 10 4V6H4C2.9 6 2 6.9 2 8V20C2 21.1 2.9 22 4 22H20C21.1 22 22 21.1 22 20V8C22 6.9 21.1 6 20 6H14V4C14 2.9 13.11 2 12 2zM12 4C12 4 12 6 12 6C12 6 12 4 12 4zM12 8C13.65 8 15 9.35 15 11C15 12.07 14.43 13 13.58 13.55L14 18H10L10.42 13.55C9.57 13 9 12.07 9 11C9 9.35 10.35 8 12 8z" fill="#B8975A"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SERVIÇOS ========== -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">NOSSOS SERVIÇOS</span>
+        <h2 class="section-title">Áreas de Atuação</h2>
+        <p class="section-subtitle">Expertise jurídica completa para proteger seus interesses com excelência e dedicação.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <article class="service-card reveal" id="srv-civil">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon"><path d="M24 4L6 14v6h36v-6L24 4z" stroke="#B8975A" stroke-width="2" stroke-linejoin="round"/><rect x="10" y="20" width="4" height="18" rx="1" stroke="#B8975A" stroke-width="2"/><rect x="22" y="20" width="4" height="18" rx="1" stroke="#B8975A" stroke-width="2"/><rect x="34" y="20" width="4" height="18" rx="1" stroke="#B8975A" stroke-width="2"/><rect x="6" y="38" width="36" height="4" rx="2" stroke="#B8975A" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-title">Direito Civil</h3>
+          <p class="service-desc">Assessoria em contratos, responsabilidade civil, cobranças e disputas patrimoniais entre particulares.</p>
+          <a href="#formulario" class="service-link">Saiba mais <span>→</span></a>
+        </article>
+        <!-- Card 2 -->
+        <article class="service-card reveal" id="srv-imob">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon"><path d="M8 44V20L24 8l16 12v24" stroke="#B8975A" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="30" width="12" height="14" rx="1" stroke="#B8975A" stroke-width="2"/><rect x="12" y="22" width="8" height="6" rx="1" stroke="#B8975A" stroke-width="2"/><rect x="28" y="22" width="8" height="6" rx="1" stroke="#B8975A" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-title">Direito Imobiliário</h3>
+          <p class="service-desc">Compra, venda, locação, usucapião, regularização de imóveis e distrato contratual.</p>
+          <a href="#formulario" class="service-link">Saiba mais <span>→</span></a>
+        </article>
+        <!-- Card 3 -->
+        <article class="service-card reveal" id="srv-cons">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon"><circle cx="24" cy="16" r="8" stroke="#B8975A" stroke-width="2"/><path d="M8 44c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="#B8975A" stroke-width="2" stroke-linecap="round"/><path d="M18 30l3 6 3-3 3 3 3-6" stroke="#B8975A" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-title">Direito do Consumidor</h3>
+          <p class="service-desc">Defesa contra práticas abusivas, cobranças indevidas, falhas em produtos e serviços.</p>
+          <a href="#formulario" class="service-link">Saiba mais <span>→</span></a>
+        </article>
+        <!-- Card 4 -->
+        <article class="service-card reveal" id="srv-trab">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon"><rect x="8" y="18" width="32" height="24" rx="3" stroke="#B8975A" stroke-width="2"/><path d="M16 18v-4a8 8 0 0116 0v4" stroke="#B8975A" stroke-width="2" stroke-linecap="round"/><path d="M8 28h32" stroke="#B8975A" stroke-width="2"/><circle cx="24" cy="28" r="3" fill="#B8975A"/></svg>
+          </div>
+          <h3 class="service-title">Direito Trabalhista</h3>
+          <p class="service-desc">Rescisões, horas extras, assédio moral, acordos trabalhistas e demissões irregulares.</p>
+          <a href="#formulario" class="service-link">Saiba mais <span>→</span></a>
+        </article>
+        <!-- Card 5 -->
+        <article class="service-card reveal" id="srv-fam">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon"><path d="M24 12C24 12 14 18 14 26c0 5.523 4.477 10 10 10s10-4.477 10-10C34 18 24 12 24 12z" stroke="#B8975A" stroke-width="2" stroke-linejoin="round"/><path d="M18 30c0-3.314 2.686-6 6-6" stroke="#B8975A" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-title">Direito de Família</h3>
+          <p class="service-desc">Divórcio, guarda de filhos, pensão alimentícia, inventários e partilha de bens.</p>
+          <a href="#formulario" class="service-link">Saiba mais <span>→</span></a>
+        </article>
+        <!-- Card 6 -->
+        <article class="service-card reveal" id="srv-emp">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon"><path d="M8 36l8-12 8 6 8-16 8 10" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="6" width="36" height="36" rx="3" stroke="#B8975A" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-title">Direito Empresarial</h3>
+          <p class="service-desc">Abertura de empresas, contratos comerciais, fusões, recuperação judicial e compliance.</p>
+          <a href="#formulario" class="service-link">Saiba mais <span>→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUEM SOMOS ========== -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <span class="section-tag">SOBRE NÓS</span>
+          <h2 class="section-title left">Quem Somos?</h2>
+          <p class="about-text">Somos um escritório de advocacia comprometido com a excelência e dedicação em cada um dos casos. Nossa abordagem é focada no cliente: ouvimos, entendemos e agimos com estratégia e rigor.</p>
+          <p class="about-text">Contamos com uma equipe especializada em diversas áreas do Direito. Na vanguarda das leis e reformas jurídicas do país, estamos aqui para ser o seu parceiro de confiança — atuando pelos seus interesses com inteligência jurídica.</p>
+          <ul class="about-checklist">
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 6.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Atendimento personalizado e humanizado</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 6.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Equipe especializada e multidisciplinar</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 6.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Estratégias jurídicas eficazes e ágeis</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 6.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Transparência em todas as etapas do processo</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 6.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sigilo absoluto e ética profissional</li>
+            <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 6.5" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Laudos e pareceres com precisão técnica</li>
+          </ul>
+          <a href="#formulario" class="btn btn-outline-dark">Torne-se um Caso de Sucesso</a>
+        </div>
+        <div class="about-image-wrap reveal reveal-delay">
+          <img src="team_meeting.png" alt="Equipe de advogados da Juri Associados em reunião profissional" class="about-img" loading="lazy" />
+          <div class="about-card-float">
+            <div class="about-float-icon">⚖</div>
+            <div>
+              <strong>15+ Anos</strong>
+              <span>de Excelência Jurídica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COUNTERS ========== -->
+  <section class="counters" id="numeros">
+    <div class="container">
+      <div class="counters-grid">
+        <div class="counter-item reveal">
+          <span class="counter-number" data-target="500" data-prefix="+">0</span>
+          <span class="counter-label">Casos Resolvidos</span>
+        </div>
+        <div class="counter-item reveal">
+          <span class="counter-number" data-target="15">0</span>
+          <span class="counter-label">Anos de Experiência</span>
+        </div>
+        <div class="counter-item reveal">
+          <span class="counter-number" data-target="98" data-suffix="%">0</span>
+          <span class="counter-label">Taxa de Sucesso</span>
+        </div>
+        <div class="counter-item reveal">
+          <span class="counter-number" data-target="1200" data-prefix="+">0</span>
+          <span class="counter-label">Clientes Atendidos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEPOIMENTOS ========== -->
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">CLIENTES SATISFEITOS</span>
+        <h2 class="section-title">O que dizem nossos clientes</h2>
+        <p class="section-subtitle">Casos reais. Resultados concretos.</p>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"A Juri Associados resolveu meu processo trabalhista em tempo recorde. Atendimento humanizado e sempre transparente em cada etapa."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #1E3A6E, #B8975A);">LM</div>
+              <div>
+                <strong>Lucas M.</strong>
+                <span>São Paulo, SP</span>
+              </div>
+            </div>
+            <span class="testimonial-area">Direito Trabalhista</span>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"Excelentes profissionais! Me senti seguro e amparado durante todo o divórcio. Recomendo de olhos fechados para qualquer situação."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #B8975A, #1B2A4A);">MT</div>
+              <div>
+                <strong>Marcos T.</strong>
+                <span>Belo Horizonte, MG</span>
+              </div>
+            </div>
+            <span class="testimonial-area">Direito de Família</span>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"Recuperei meu imóvel graças à equipe da Juri. Competência e dedicação em cada etapa do processo. Resultado além do esperado."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #2C3E6B, #B8975A);">ZR</div>
+              <div>
+                <strong>Zelda R.</strong>
+                <span>Rio de Janeiro, RJ</span>
+              </div>
+            </div>
+            <span class="testimonial-area">Direito Imobiliário</span>
+          </div>
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"O escritório me auxiliou na abertura da minha empresa com toda a segurança jurídica necessária. Profissionais de altíssimo nível."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #1E3A6E, #2C3E6B);">AP</div>
+              <div>
+                <strong>Ana P.</strong>
+                <span>Curitiba, PR</span>
+              </div>
+            </div>
+            <span class="testimonial-area">Direito Empresarial</span>
+          </div>
+          <!-- Testimonial 5 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"Fui cobrado indevidamente por uma empresa e a Juri Associados resolveu tudo rapidamente. Equipe comprometida com o meu direito."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #B8975A, #2C3E6B);">RS</div>
+              <div>
+                <strong>Ricardo S.</strong>
+                <span>São Paulo, SP</span>
+              </div>
+            </div>
+            <span class="testimonial-area">Direito do Consumidor</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-controls">
+        <button class="slider-btn" id="prevBtn" aria-label="Depoimento anterior">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextBtn" aria-label="Próximo depoimento">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO / LOCALIZAÇÃO ========== -->
+  <section class="location-section" id="contato">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">FALE CONOSCO</span>
+        <h2 class="section-title">Localização & Contato</h2>
+      </div>
+      <div class="location-grid">
+        <div class="location-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.07 2.18 2 2 0 012.05 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016 17.7l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Telefone</span>
+              <a href="tel:+551100000000" class="contact-value">(11) XXXX-XXXX</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8A8.5 8.5 0 017.7 19.1L3 20l.9-4.7a8.5 8.5 0 01-.9-3.8 8.5 8.5 0 0118 0z" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/5511000000000" class="contact-value">(11) XXXX-XXXX</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">E-mail</span>
+              <a href="mailto:contato@juriassociados.com.br" class="contact-value">contato@juriassociados.com.br</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" stroke="#B8975A" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Endereço</span>
+              <span class="contact-value">Rua [Endereço], Nº XXX — São Paulo, SP</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#B8975A" stroke-width="2"/><polyline points="12,6 12,12 16,14" stroke="#B8975A" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Horário</span>
+              <span class="contact-value">Seg à Sex: 08h às 18h | Sáb: 09h às 13h</span>
+            </div>
+          </div>
+        </div>
+        <div class="location-map reveal reveal-delay">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197!2d-46.6616!3d-23.5489!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt!2sbr!4v1609372800000!5m2!1spt!2sbr"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Juri Associados em São Paulo"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULÁRIO ========== -->
+  <section class="form-section" id="formulario">
+    <div class="container">
+      <div class="form-grid">
+        <div class="form-left reveal">
+          <span class="section-tag light">CONSULTA GRATUITA</span>
+          <h2 class="section-title light">Agende uma Consulta</h2>
+          <p class="form-subtitle">Fale com nossos especialistas. A primeira orientação é gratuita.</p>
+          <div class="form-trust-items">
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3L4 7v5c0 5.25 3.4 10.15 8 11.35C16.6 22.15 20 17.25 20 12V7l-8-4z" fill="#B8975A" opacity="0.9"/></svg>
+              <span>Sigilo absoluto garantido</span>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#B8975A" stroke-width="2"/><path d="M12 8v4l3 3" stroke="#B8975A" stroke-width="2" stroke-linecap="round"/></svg>
+              <span>Resposta em até 24 horas</span>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#B8975A" stroke-width="2"/></svg>
+              <span>Sem compromisso</span>
+            </div>
+          </div>
+        </div>
+        <div class="form-right reveal reveal-delay">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com.br" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="area">Área do Direito *</label>
+              <select id="area" name="area" required>
+                <option value="" disabled selected>Selecione a área</option>
+                <option value="civil">Direito Civil</option>
+                <option value="imobiliario">Direito Imobiliário</option>
+                <option value="consumidor">Direito do Consumidor</option>
+                <option value="trabalhista">Direito Trabalhista</option>
+                <option value="familia">Direito de Família</option>
+                <option value="empresarial">Direito Empresarial</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Descreva brevemente o seu caso</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos um pouco sobre a sua situação..."></textarea>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" id="whatsapp-consent" name="whatsapp-consent" />
+              <label for="whatsapp-consent">Aceito receber contato por WhatsApp</label>
+            </div>
+            <button type="submit" class="btn btn-submit" id="submitBtn">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8A8.5 8.5 0 017.7 19.1L3 20l.9-4.7a8.5 8.5 0 01-.9-3.8 8.5 8.5 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Solicitar Consulta Gratuita
+            </button>
+            <div class="form-security">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="#8A8F9E" stroke-width="1.5"/><path d="M7 11V7a5 5 0 0110 0v4" stroke="#8A8F9E" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span>Seus dados estão protegidos. Sigilo garantido.</span>
+            </div>
+            <div class="form-success" id="formSuccess">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="#B8975A" stroke-width="2" stroke-linecap="round"/><polyline points="22,4 12,14.01 9,11.01" stroke="#B8975A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <strong>Mensagem enviada com sucesso!</strong>
+                <p>Nossa equipe entrará em contato em breve.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo footer-logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="18" y="2" width="4" height="5" rx="1" fill="#B8975A"/>
+              <rect x="4" y="30" width="32" height="4" rx="2" fill="#B8975A"/>
+              <rect x="10" y="10" width="4" height="22" rx="1" fill="#B8975A"/>
+              <rect x="18" y="8" width="4" height="24" rx="1" fill="#B8975A"/>
+              <rect x="26" y="10" width="4" height="22" rx="1" fill="#B8975A"/>
+              <rect x="2" y="34" width="36" height="4" rx="2" fill="#B8975A"/>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-juri" style="color:#ffffff;">JURI</span>
+              <span class="logo-assoc" style="color:#B8975A;">Associados</span>
+            </div>
+          </a>
+          <p class="footer-slogan">"Direito com estratégia. Justiça com humanidade."</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#sobre">Quem Somos</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Áreas de Atuação</h4>
+          <ul>
+            <li><a href="#servicos">Direito Civil</a></li>
+            <li><a href="#servicos">Direito Imobiliário</a></li>
+            <li><a href="#servicos">Direito do Consumidor</a></li>
+            <li><a href="#servicos">Direito Trabalhista</a></li>
+            <li><a href="#servicos">Direito de Família</a></li>
+            <li><a href="#servicos">Direito Empresarial</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contato</h4>
+          <p><a href="tel:+551100000000">(11) XXXX-XXXX</a></p>
+          <p><a href="mailto:contato@juriassociados.com.br">contato@juriassociados.com.br</a></p>
+          <p>Rua [Endereço], Nº XXX<br/>São Paulo, SP</p>
+          <div class="footer-oab">
+            <span>OAB nº XXXXX/SP</span>
+            <span>CNPJ XX.XXX.XXX/XXXX-XX</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Juri Associados — Todos os direitos reservados</p>
+        <p>Desenvolvido com excelência e dedicação</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/5511000000000" class="whatsapp-float" id="whatsappFloat" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="white"/>
+    </svg>
+    <span class="whatsapp-pulse"></span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
